@@ -1,0 +1,6 @@
+{
+  "name": "NAFETH - نفّذ",
+  "description": "وكيل ذكاء اصطناعي شخصي لتنفيذ المهام اليومية وإدارة الهاتف بالأوامر الصوتية والكتابية بالعربية والإنجليزية. | AI smart agent for daily task execution and device management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
